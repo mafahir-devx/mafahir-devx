@@ -9,9 +9,7 @@
 </p>
 
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=mafahir-devx&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-</p>
+
 
 </div>
 
