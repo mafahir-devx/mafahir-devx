@@ -5,7 +5,7 @@
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=34&duration=2000&pause=600&color=00FF41&center=true&vCenter=true&width=950&lines=%3E+Booting..+Mafahir-Devx.exe+%7C;%3E+Hey%21+%F0%9F%91%8B+I%27m+Muhammad+Mafahir+%7C;%3E+Software+Engineer+%7C;%3E+C%23+%2F+.NET+Developer+%7C;%3E+Learning+Cloud+%26+DevOps+%7C;%3E+Cyber+Defense+%26+Security+Engineering+%7C;%3E+Building+Real+Projects+%7C;%3E+Automating+What+Can+Be+Automated+%7C;%3E+Fueled+by+Coffee+%26+Code+%7C;%3E+Code.+Test.+Deploy.+Repeat.+%7C;%3E+System+Online.+Let%27s+Build.+%7C" alt="Mafahir Developer Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=34&duration=2000&pause=600&color=00FF41&center=true&vCenter=true&width=950&lines=%3E+Booting..+Mafahir-Devx.exe+%7C;%3E+Hey%21+%F0%9F%91%8B+I%27m+Muhammad+Mafahir+%7C;%3E+Software+Engineer+%7C;%3E+C%23+%2F+.NET+Developer+%7C;%3E+Learning+Cloud+%26+DevOps+%7C;%3E+Cyber+Defense+%26+Security+Engineering+%7C;%3E+Currently+Working+on+a+Project+%7C;%3E+Building+Real+Projects+%7C;%3E+Automating+What+Can+Be+Automated+%7C;%3E+Fueled+by+Coffee+%26+Code+%7C;%3E+Code.+Test.+Deploy.+Repeat.+%7C;%3E+System+Online.+Let%27s+Build.+%7C" alt="Mafahir Developer Typing Animation" />
 </p>
 
 <p>
